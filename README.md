@@ -11,6 +11,8 @@ Esta versión es una reescritura completa del juego original en un solo HTML, ah
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+**[▶ Demo en línea](https://trivialc.netlify.app)**
+
 ## Contenido
 
 - [Capturas](#capturas)
